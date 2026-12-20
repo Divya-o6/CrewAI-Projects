@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+crewai[google-genai]
+crewai-tools
+ddgs
+pandas
+requests
+beautifulsoup4
+python-dotenv
