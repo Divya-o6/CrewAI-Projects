@@ -216,7 +216,6 @@ outputs/
 .
 ├── app.py              # FastAPI app: all 10 crews/flows and the /agent1../agent10 routes
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
@@ -232,7 +231,3 @@ outputs/
 - **Security.** CORS is open (`*`) and there is no authentication. Add an API key check and restrict origins before exposing this publicly.
 
 ---
-
-## License
-
-Add your license here (for example MIT).
